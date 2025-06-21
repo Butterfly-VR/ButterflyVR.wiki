@@ -1,6 +1,6 @@
 Currently ButterflyVR does not have any permanent servers open, or any system for downloading content packages to your device. Therefore, in order to see user created content such as avatars when joining a server you must first manually download and add the content. Currently there is no form of sdk or other tooling for creating content, so the process of doing so is also listed here.
 
-### adding user generated content
+### Adding user generated content
 > [!CAUTION]
 > While ButterflyVR takes steps to ensure content cannot contain malicious scripts, these protections have not been rigorously tested. You install content at your own risk
 1. download the content you wish to add, a channel for posting avatars is available at our [discord](https://discord.gg/vHdewgkj3e)
@@ -15,7 +15,7 @@ Currently ButterflyVR does not have any permanent servers open, or any system fo
 
 5. If the game is currently running, close and reopen your avatar menu to see the new avatars, and click "reload all avatars" if other users equipped the avatar.
 
-### Created User Generated Content
+### Creating user generated content
 currently there is no tooling for creating avatars, as such the process is manual. Additionally, content created this early in development is prone to breaking changes. If you wish to create content anyways please follow the following steps.
 
 1. Download or clone the ButterflyVR repository
