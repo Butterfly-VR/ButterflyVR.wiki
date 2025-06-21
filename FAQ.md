@@ -56,6 +56,6 @@ There are two possible causes for this:
 ## How do I enable scripts for avatars? / I get a warning in the console when trying to load a custom avatar
 
 > [!CAUTION] 
-> Enabling scripts on avatar effectively allows remote code execution! There is no limits on what someone can do in a GDScript attached to an avatar. DO NOT ENABLE SCRIPTS UNLESS YOU PERSONALLY TRUST THE CREATOR OF THE AVATAR! once official scripting support is implemented this workaround will be disabled
+> Enabling scripts on avatar effectively allows remote code execution! There is no limits on what someone can do in a GDScript attached to an avatar. DO NOT ENABLE SCRIPTS UNLESS YOU PERSONALLY TRUST THE CREATOR OF THE AVATAR! Once official scripting support is implemented this workaround will be disabled
 
 If you are ABSOLUTELY SURE you want to enable scripts, pass the command line argument "--unsafe-load". You do this at your own risk.
