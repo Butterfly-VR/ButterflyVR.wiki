@@ -20,7 +20,7 @@ currently there is no tooling for creating avatars, as such the process is manua
 
 1. Download or clone the ButterflyVR repository
 2. Open the project in the [godot editor](https://godotengine.org/) 4.4.1
-3. Add the content you want to add to the game, this can consist of a single 'root' scene, subscenes within the main scene, and resources used by the scene
+3. Add the content you want to add to the game, this can consist of a single 'root' scene, subscenes within the main scene, and resources used by the scenes
 4. Ensure you are not using any GDScripts otherwise your content will not be loaded, if you only intend to use the content privately you can allow scripts be following [these instruction](https://github.com/Butterfly-VR/ButterflyVR/wiki/FAQ#how-do-i-enable-scripts-for-avatars--i-get-a-warning-in-the-console-when-trying-to-load-a-custom-avatar)
 5. (optional) If you are using a humanoid skeleton consider setting up and using the IKMarker node, more info is available in its docs
 6. Once the content is complete use the export option, select only the root scene and choose "export selected and all dependancies", then export as pck
